@@ -72,7 +72,7 @@
 ### 1. Клонувати репозиторій
 
 ```bash
-git clone https://github.com/BieliaievaIryna/fullstack-hw48-react-taiwindcss
+git clone https://github.com/BieliaievaIryna/fullstack-hw48-react-tailwindcss
 ```
 
 ### 2. Встановити залежності
@@ -87,7 +87,7 @@ npm run dev
 
 ## Демо
 
-Розгорнуто на [Vercel](https://fullstack-hw48-react-taiwindcss.vercel.app/)
+Розгорнуто на [Vercel](https://fullstack-hw48-react-tailwindcss.vercel.app/)
 
 ## Примітки
 - Вся стилізація виконана через Tailwind CSS
